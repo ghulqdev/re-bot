@@ -1,0 +1,4 @@
+discord.py>=2.7.1
+asyncmy>=0.2.11
+python-dotenv>=1.0.1
+psutil>=7.0.0

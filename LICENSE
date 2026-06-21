@@ -1,0 +1,83 @@
+Custom Proprietary License
+
+Copyright (c) ghulq. All Rights Reserved.
+
+1. OWNERSHIP
+
+   This software, including all of its source code, documentation, database
+   schema, and associated assets (the "Software"), is the sole and exclusive
+   property of ghulq ("the Owner"). All right, title, and interest in and to
+   the Software, including all intellectual property rights therein, are and
+   shall remain vested in the Owner.
+
+2. PERMITTED USE
+
+   Any person or entity lawfully in possession of the Software ("Recipient")
+   may use, run, host, and deploy the Software as provided, without
+   modification, for their own purposes.
+
+3. RESTRICTION ON ALTERATION
+
+   No Recipient, nor any other person or entity, may modify, adapt, alter,
+   translate, reverse-engineer, decompile, create derivative works from, or
+   otherwise change any part of the Software (an "Alteration") without the
+   Owner's prior, explicit, written approval.
+
+4. CONDITIONS ON APPROVED ALTERATIONS
+
+   Where the Owner has granted prior written approval for an Alteration,
+   that approval is conditioned on the following requirements being met in
+   full:
+
+     a. The Alteration, and any work derived from it, must retain this
+        License in its entirety, unmodified, applied to the Alteration and
+        to the Software as altered; and
+
+     b. The Alteration must be published and made publicly available as
+        open source under the same terms as this License, so that the
+        Owner and the public retain the ability to inspect, audit, and
+        verify compliance with this License.
+
+   Any approval granted under this Section is automatically and immediately
+   revoked, retroactively to the date it was granted, if either condition
+   (a) or (b) is not met or ceases to be met.
+
+5. UNAUTHORIZED ALTERATION
+
+   Any Alteration made without the Owner's prior written approval, and any
+   Alteration that fails to satisfy Section 4, is unauthorized and
+   constitutes a material breach of this License and an infringement of the
+   Owner's rights in the Software. The Owner reserves the right to pursue
+   any and all legal remedies available under applicable law against any
+   individual or entity responsible for an unauthorized Alteration,
+   including but not limited to claims for copyright and intellectual
+   property infringement, injunctive relief, and damages.
+
+6. NO TRANSFER OF OWNERSHIP
+
+   Nothing in this License shall be construed as transferring or assigning
+   any ownership interest in the Software to any Recipient or third party,
+   regardless of any Alteration, contribution, or use permitted hereunder.
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+8. GOVERNING LAW
+
+   This License shall be governed by, and construed in accordance with, the
+   laws applicable to the Owner, without regard to any conflict-of-law
+   principles that would result in the application of the laws of any other
+   jurisdiction.
+
+9. ACCEPTANCE
+
+   By accessing, using, copying, deploying, or otherwise dealing with the
+   Software in any way, you acknowledge that you have read and understood
+   this License and agree to be bound by its terms.
