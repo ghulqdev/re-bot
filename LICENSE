@@ -1,83 +1,104 @@
-Custom Proprietary License
+CUSTOM PROPRIETARY SOFTWARE LICENSE
+Version 1.0
 
-Copyright (c) ghulq. All Rights Reserved.
+Copyright (c) ghulq.
+All Rights Reserved.
 
-1. OWNERSHIP
+	1	DEFINITIONS
 
-   This software, including all of its source code, documentation, database
-   schema, and associated assets (the "Software"), is the sole and exclusive
-   property of ghulq ("the Owner"). All right, title, and interest in and to
-   the Software, including all intellectual property rights therein, are and
-   shall remain vested in the Owner.
+“Software” means all source code, object code, compiled code, scripts, libraries, documentation, database structures, configuration files, assets, resources, updates, modifications, and any portion thereof distributed by the Owner.
 
-2. PERMITTED USE
+“Owner” means ghulq, the sole copyright holder and licensor.
 
-   Any person or entity lawfully in possession of the Software ("Recipient")
-   may use, run, host, and deploy the Software as provided, without
-   modification, for their own purposes.
+“Recipient” means any individual or entity that accesses, obtains, possesses, uses, copies, hosts, deploys, or otherwise interacts with the Software.
 
-3. RESTRICTION ON ALTERATION
+“Modification” means any alteration, adaptation, enhancement, translation, port, derivative work, fork, patch, extension, integration, or other change to the Software or any portion thereof.
 
-   No Recipient, nor any other person or entity, may modify, adapt, alter,
-   translate, reverse-engineer, decompile, create derivative works from, or
-   otherwise change any part of the Software (an "Alteration") without the
-   Owner's prior, explicit, written approval.
+	2	OWNERSHIP
 
-4. CONDITIONS ON APPROVED ALTERATIONS
+The Software is licensed, not sold.
 
-   Where the Owner has granted prior written approval for an Alteration,
-   that approval is conditioned on the following requirements being met in
-   full:
+The Owner retains all right, title, and interest in and to the Software, including all copyrights, trade secrets, trademarks, patents, and other intellectual property rights.
 
-     a. The Alteration, and any work derived from it, must retain this
-        License in its entirety, unmodified, applied to the Alteration and
-        to the Software as altered; and
+No ownership rights are transferred under this License.
 
-     b. The Alteration must be published and made publicly available as
-        open source under the same terms as this License, so that the
-        Owner and the public retain the ability to inspect, audit, and
-        verify compliance with this License.
+	3	LIMITED LICENSE GRANT
 
-   Any approval granted under this Section is automatically and immediately
-   revoked, retroactively to the date it was granted, if either condition
-   (a) or (b) is not met or ceases to be met.
+Subject to full compliance with this License, the Owner grants Recipients a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to:
 
-5. UNAUTHORIZED ALTERATION
+(a) use the unmodified Software;
+(b) host and deploy the unmodified Software; and
+(c) make archival backup copies solely for disaster recovery purposes.
 
-   Any Alteration made without the Owner's prior written approval, and any
-   Alteration that fails to satisfy Section 4, is unauthorized and
-   constitutes a material breach of this License and an infringement of the
-   Owner's rights in the Software. The Owner reserves the right to pursue
-   any and all legal remedies available under applicable law against any
-   individual or entity responsible for an unauthorized Alteration,
-   including but not limited to claims for copyright and intellectual
-   property infringement, injunctive relief, and damages.
+All rights not expressly granted are reserved by the Owner.
 
-6. NO TRANSFER OF OWNERSHIP
+	4	PROHIBITED ACTIVITIES
 
-   Nothing in this License shall be construed as transferring or assigning
-   any ownership interest in the Software to any Recipient or third party,
-   regardless of any Alteration, contribution, or use permitted hereunder.
+Without the Owner’s prior written consent, no Recipient may:
 
-7. NO WARRANTY
+(a) modify the Software;
+(b) create derivative works;
+(c) reverse engineer, decompile, disassemble, or attempt to derive source code;
+(d) redistribute, publish, sell, lease, sublicense, transfer, or otherwise provide the Software to third parties;
+(e) remove or alter copyright notices or license notices;
+(f) incorporate the Software into another project;
+(g) use any portion of the Software to train, fine-tune, evaluate, or improve machine learning or artificial intelligence systems;
+(h) offer modified or derivative versions of the Software as a hosted service, SaaS product, or managed service; or
+(i) circumvent or attempt to circumvent any restriction contained in this License.
 
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
-   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
-   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-   DEALINGS IN THE SOFTWARE.
+	5	MODIFICATION APPROVAL
 
-8. GOVERNING LAW
+Modifications may only be made with the Owner’s prior written approval.
 
-   This License shall be governed by, and construed in accordance with, the
-   laws applicable to the Owner, without regard to any conflict-of-law
-   principles that would result in the application of the laws of any other
-   jurisdiction.
+Any approval may impose additional conditions at the Owner’s sole discretion.
 
-9. ACCEPTANCE
+Approval may be revoked prospectively upon written notice if the Recipient fails to comply with any condition imposed by the Owner.
 
-   By accessing, using, copying, deploying, or otherwise dealing with the
-   Software in any way, you acknowledge that you have read and understood
-   this License and agree to be bound by its terms.
+	6	ATTRIBUTION
+
+All copies of the Software must retain all copyright notices, ownership notices, and license notices exactly as provided by the Owner.
+
+	7	TERMINATION
+
+This License automatically terminates immediately upon any violation of its terms.
+
+Upon termination, the Recipient must immediately:
+
+(a) cease all use of the Software;
+(b) remove all deployed instances;
+(c) destroy all copies in their possession or control; and
+(d) certify compliance upon the Owner’s written request.
+
+Termination does not limit any legal remedies available to the Owner.
+
+	8	ENFORCEMENT
+
+Any unauthorized use, modification, distribution, reproduction, derivative work, hosting, sublicensing, or commercial exploitation of the Software constitutes copyright infringement and a material breach of this License.
+
+The Owner reserves the right to pursue all remedies available under applicable law, including injunctive relief, damages, statutory damages, attorney fees where permitted, and any other available equitable or legal remedies.
+
+	9	NO WARRANTY
+
+THE SOFTWARE IS PROVIDED “AS IS” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, OR ACCURACY.
+
+	10	LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OWNER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THE SOFTWARE.
+
+	11	GOVERNING LAW
+
+This License shall be governed exclusively by the laws of the jurisdiction in which the Owner resides, excluding conflict-of-law rules.
+
+Any dispute arising under this License shall be brought exclusively in the courts located within that jurisdiction.
+
+	12	SEVERABILITY
+
+If any provision of this License is found unenforceable, the remaining provisions shall remain in full force and effect.
+
+	13	ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between the Owner and the Recipient concerning the Software and supersedes all prior understandings relating to the Software.
+
+	14	ACCEPTANCE
+
+By accessing, copying, downloading, possessing, using, hosting, deploying, or otherwise interacting with the Software, the Recipient acknowledges that they have read, understood, and agree to be bound by this License.
